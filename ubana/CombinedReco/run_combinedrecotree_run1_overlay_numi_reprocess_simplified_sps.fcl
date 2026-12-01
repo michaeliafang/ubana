@@ -1,0 +1,4 @@
+#include "run_combinedrecotree_run1_overlay_numi_sps.fcl"
+
+physics.analyzers.wcpselection.RunLArPID: false
+physics.analyzers.wcpselection.RunBackTracking: false
