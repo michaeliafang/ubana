@@ -1,6 +1,0 @@
-# The NuMI EXT and overlay jobs use the same flash window and shower sequence.
-#include "run_fullshowerreco_overlay_numi_reprocess_sps.fcl"
-
-physics.producers.spsshowerhits.SpacePointProducer: "sps::DataRecoStage2n"
-physics.producers.spsshowerhits.SourceHitProducer: "nuslhits::DataRecoStage2n"
-physics.producers.showerreco3d.SingleShowerRecovery.SpacePointProducer: "sps::DataRecoStage2n"
