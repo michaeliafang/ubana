@@ -1,3 +1,1 @@
-#include "run_combinedrecotree_run3_dataOFF_numi.fcl"
-
-physics.filters.nuselection.AnalysisTools.shower.SaveSpacePoints: true
+#include "run_combinedrecotree_run3_dataOFF_numi_reprocess_simplified_sps.fcl"
