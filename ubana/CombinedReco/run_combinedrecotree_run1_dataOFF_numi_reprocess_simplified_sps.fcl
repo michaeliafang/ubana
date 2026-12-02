@@ -3,5 +3,3 @@
 physics.filters.nuselection.AnalysisTools.shower.SaveSpacePoints: true
 physics.analyzers.wcpselection.RunLArPID: false
 physics.analyzers.wcpselection.RunBackTracking: false
-physics.analyzers.wcpselection.MC: false
-physics.analyzers.wcpselection.get_redk2nu_time: false
