@@ -1,0 +1,5 @@
+#include "run_combinedrecotree_run3_wiremod_overlay_numi.fcl"
+
+physics.filters.nuselection.AnalysisTools.shower.SaveSpacePoints: true
+physics.analyzers.wcpselection.RunLArPID: false
+physics.analyzers.wcpselection.RunBackTracking: false
